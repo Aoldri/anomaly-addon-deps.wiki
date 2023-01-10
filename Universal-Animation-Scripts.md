@@ -49,7 +49,7 @@ Initial animation is the same as the transition animation
 Target animation is the same as the transition animation
 Initial animation is the same as the target animation
 
-This script should now distinguish between empty and non-empty states, as well as other variants defined in the Features section.
+This script should now distinguish between empty and non-empty states, as well as other variants defined in the [Features](https://github.com/Aoldri/anomaly-addon-deps/wiki/Universal-Animation-Scripts#features) section.
 
 Addendum: The fact that this script intercepts and plays a different animation in response to a starting-target animation pair means that the next animation can change after completing the transition animation. 
 For example, a player could go from walk to sprint, triggering the `walk2sprint` animation. Then, during the walk2sprint animation, go back to walking. This would cause the next animation to be walk, instead of sprint. Thus, these kinds of sequences should be considered if you intend on creating these interpolation animations (e.g. you would have to capture `walk2sprint` -> `walk` for the `sprint2walk` transition).
@@ -110,7 +110,7 @@ Variant animations are different variations of the same animation that are selec
 
 This script allows for variant animations to be defined in the config and select them at random.
 
-To use, define variant animations in the script, and suffix the name of the animation with ‘_variantX’ (according to the Table of Priorities), where X is some incrementing number up to the number of variants you want.
+To use, define variant animations in the script, and suffix the name of the animation with ‘_variantX’ (according to the [Table of Priorities](https://github.com/Aoldri/anomaly-addon-deps/wiki/Universal-Animation-Scripts#table-of-priorities)), where X is some incrementing number up to the number of variants you want.
 
 Example:
 ```
@@ -130,7 +130,7 @@ Weapons can misfire, requiring the player to ‘unjam’ the gun before it can f
 * **Failure to Eject** works like this script’s `jammed` variants in which the malfunction is visible, with its own variant of the `idle` animation.
 * **Double Feed** works similar to **Failure to Eject**, but require the removal of the magazine before clearing.
 
-To use, append `_jammed` to the name of animation, according to the Table of Priorities.
+To use, append `_jammed` to the name of animation, according to the [Table of Priorities](https://github.com/Aoldri/anomaly-addon-deps/wiki/Universal-Animation-Scripts#table-of-priorities).
 
 WPO Integration:
 * Use `anm_reload_misfire` for  **Misfires**
